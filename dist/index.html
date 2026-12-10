@@ -11,7 +11,7 @@
 *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--bg);color:var(--ink);font-family:'Noto Sans TC','Noto Sans KR',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;line-height:1.72} button,input{font:inherit} button{cursor:pointer} ::selection{background:#cae8d7}
 .layout{max-width:1536px;margin:auto;display:grid;grid-template-columns:256px minmax(0,1fr);min-height:100vh}
 .sidebar{background:#f3f6f2;border-right:1px solid #e1e9e2;padding:32px 18px;position:sticky;top:0;height:100vh;overflow-y:auto;display:flex;flex-direction:column;gap:27px}
-.logo{display:flex;align-items:center;gap:12px;padding:0 10px}.logo-mark{width:44px;height:44px;border-radius:15px;background:var(--green);color:white;font-weight:800;display:grid;place-items:center;font-size:18px;box-shadow:0 6px 14px #2f736629}.logo-title{font-size:17px;font-weight:800;letter-spacing:-.5px}.logo-sub{color:var(--muted);font-size:11px;letter-spacing:1.3px}.nav-label{color:#22584a;letter-spacing:1px;font-size:1.125rem;font-weight:800;margin:0 12px 8px}.nav-buttons{display:flex;flex-direction:column;gap:5px}.navbtn{width:100%;border:0;text-align:left;background:transparent;color:#53665f;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:12px;font-size:13px;transition:.18s}.navbtn:hover{background:#e5ece7}.navbtn.active{background:#dfeee5;color:#22584a;font-weight:800}.nav-ico{width:23px;text-align:center;font-size:18px}.sidebar-foot{margin-top:auto;padding:16px;border:1px solid #e0e9e2;border-radius:15px;color:#71847b;font-size:12px;line-height:1.7;background:#f9fbf8}
+.logo{display:flex;align-items:center;gap:12px;padding:0 10px}.logo-mark{width:44px;height:44px;border-radius:15px;background:var(--green);color:white;font-weight:800;display:grid;place-items:center;font-size:18px;box-shadow:0 6px 14px #2f736629}.logo-title{font-size:17px;font-weight:800;letter-spacing:-.5px}.logo-sub{color:var(--muted);font-size:11px;letter-spacing:1.3px}.nav-label{color:#22584a;letter-spacing:1px;font-size:1.125rem;font-weight:800;margin:0 12px 8px}.nav-buttons{display:flex;flex-direction:column;gap:5px}.navbtn{width:100%;border:0;text-align:left;background:transparent;color:#53665f;display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:12px;font-size:13px;transition:.18s}.navbtn:hover{background:#e5ece7}.navbtn.active{background:#dfeee5;color:#22584a;font-weight:800}.nav-ico{min-width:23px;flex-shrink:0;text-align:center;font-size:18px}.sidebar-foot{margin-top:auto;padding:16px;border:1px solid #e0e9e2;border-radius:15px;color:#71847b;font-size:12px;line-height:1.7;background:#f9fbf8}
 .main{min-width:0;padding:40px 56px 100px}.topline{display:flex;justify-content:space-between;align-items:center;gap:15px;color:#738078;font-size:12px;letter-spacing:.07em;font-weight:700;margin-bottom:32px}.topdot{width:7px;height:7px;background:#4a9b7c;border-radius:50%;display:inline-block;margin-right:9px}.topright{background:white;border:1px solid var(--line);padding:6px 13px;border-radius:20px}
 .view{display:none;animation:fade .22s ease}.view.active{display:block}@keyframes fade{from{opacity:.5;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
 .eyebrow{font-size:12px;font-weight:800;letter-spacing:2px;color:var(--green);margin:0 0 9px;text-transform:uppercase}.headline{font-size:clamp(29px,3vw,43px);font-weight:800;letter-spacing:-1.8px;line-height:1.28;margin:0 0 14px}.subtitle{font-size:15px;color:var(--muted);max-width:710px;line-height:1.9;margin:0 0 26px}.korean{font-family:'Noto Sans KR','Noto Sans TC',sans-serif;letter-spacing:-.3px;word-break:keep-all}
@@ -53,13 +53,12 @@
   <div class="logo"><div class="logo-mark korean">한</div><div><div class="logo-title">JaeBong的韓文字典</div><div class="logo-sub">韓文學習筆記</div></div></div>
   <div><div class="nav-label">學習目錄</div><nav class="nav-buttons" id="mainNav" aria-label="學習導覽">
     <button class="navbtn active" data-page="home"><span class="nav-ico">⌂</span>學習總覽</button>
-    <button class="navbtn" data-page="152"><span class="nav-ico">①</span><span>V-(으)ㄴ 채(로)</span></button>
-    <button class="navbtn" data-page="153"><span class="nav-ico">②</span><span>A-(으)ㄴ지 / V-는지</span></button>
-    <button class="navbtn" data-page="154"><span class="nav-ico">▤</span>P.154 閱讀理解</button>
-    <button class="navbtn" data-page="155"><span class="nav-ico">◎</span>P.155 口說練習</button>
+    <button class="navbtn" data-page="152"><span class="nav-ico" aria-hidden="true">①②</span><span>V-(으)ㄴ 채(로)<br>A-(으)ㄴ지 / V-는지</span></button>
+    <button class="navbtn" data-page="154"><span class="nav-ico" aria-hidden="true">📖</span>P.154 閱讀理解</button>
+    <button class="navbtn" data-page="155"><span class="nav-ico" aria-hidden="true">🗣️</span>P.155 口說練習</button>
     <button class="navbtn" data-page="169"><span class="nav-ico">③</span><span>V-아다(가) / -어다(가)<br>A-다는 N / V-ㄴ·는다는 N</span></button>
-    <button class="navbtn" data-page="170"><span class="nav-ico">▤</span>P.170 市集閱讀</button>
-    <button class="navbtn" data-page="171"><span class="nav-ico">◎</span>P.171 市場口說</button>
+    <button class="navbtn" data-page="170"><span class="nav-ico" aria-hidden="true">📖</span>P.170 市集閱讀</button>
+    <button class="navbtn" data-page="171"><span class="nav-ico" aria-hidden="true">🗣️</span>P.171 市場口說</button>
     <button class="navbtn" data-page="vocab"><span class="nav-ico">▦</span>單字總表</button>
     <button class="navbtn" data-page="source"><span class="nav-ico">▧</span>教材原圖</button>
   </nav></div>
@@ -99,7 +98,7 @@
       <div class="example"><div class="ko korean">지하철 안에서 문에 기댄 채로 음식을 먹고 있는 사람들을 자주 볼 수 있다.</div><div class="zh">在地鐵裡經常可以看到靠著車門吃東西的人。</div><div class="detail korean">기댄 채로（靠著的狀態） · 먹고 있다（正在吃）</div></div>
       <div class="note amber">教材練習還出現「가스 불을 켜 놓은 채로 외출해서 불이 날 뻔했어요.」——瓦斯爐火開著就外出，差點發生火災。</div>
     </div>
-    <button class="outlinebtn" data-goto="153">下一頁：是否…… →</button>
+    <button class="outlinebtn" data-goto="153">下一個句型：是否……</button>
   </section>
   <section class="view" id="view-153" aria-labelledby="h153">
     <div class="eyebrow">PAGE 153 · 문법 02</div><h1 class="headline korean" id="h153">A-(으)ㄴ지 / V-는지</h1><p class="subtitle">用來表達「是否……」或「究竟是哪一種情況」，常搭配 모르다、알다、확인하다、물어보다 等動詞。</p>
@@ -208,7 +207,11 @@
 'use strict';
 const views=[...document.querySelectorAll('.view')];
 const navButtons=[...document.querySelectorAll('.navbtn')];
-function go(page){if(!document.getElementById('view-'+page))page='home';views.forEach(v=>v.classList.toggle('active',v.id==='view-'+page));navButtons.forEach(n=>{let active=n.dataset.page===page;n.classList.toggle('active',active);n.setAttribute('aria-current',active?'page':'false')});window.scrollTo({top:0,behavior:'instant'});try{history.replaceState(null,'','#'+page)}catch(e){} }
+function go(page){if(!document.getElementById('view-'+page))page='home';const combinedGrammar=page==='152'||page==='153';
+views.forEach(v=>v.classList.toggle('active',v.id==='view-'+page||(combinedGrammar&&['view-152','view-153'].includes(v.id))));
+navButtons.forEach(n=>{let active=n.dataset.page===(combinedGrammar?'152':page);n.classList.toggle('active',active);n.setAttribute('aria-current',active?'page':'false')});if(page==='153')document.getElementById('view-153').scrollIntoView();
+else window.scrollTo({top:0,behavior:'instant'});
+try{history.replaceState(null,'','#'+page)}catch(e){} }
 navButtons.forEach(b=>b.addEventListener('click',()=>go(b.dataset.page)));
 document.querySelectorAll('[data-goto]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.goto)));
 window.addEventListener('hashchange',()=>go(location.hash.replace('#','')||'home'));
